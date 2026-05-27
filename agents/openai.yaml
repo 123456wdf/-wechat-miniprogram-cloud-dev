@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序云开发"
+  short_description: "原生微信小程序与微信云开发从零构建、迭代和排错助手"
+  default_prompt: "Use $wechat-miniprogram-cloud-dev to turn my PRD or idea into a native WeChat Mini Program with WeChat Cloud Base, including subject-type checks, UI design, cloud functions, assets, and release validation."
